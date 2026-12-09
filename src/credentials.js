@@ -35,7 +35,7 @@ async function loadSecret() {
   return resp.Parameter?.Value;
 }
 
-/** @returns {Promise<object>} */
+/** @returns {Promise<Object<string,string>>} */
 async function loadCredentialData() {
   msg("Fetching credential data (should only occur during cold start).");
   const response = await s3.send(

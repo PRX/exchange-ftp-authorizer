@@ -89,6 +89,7 @@ export default async function checkUsage(username) {
   // [{ timestamp: 2025/01/01 05 AM, value: 0 }, { timestamp: 2025/01/01 10 AM, value: 5 }]
   // Some timestamps may appear more than once, if there was a corresponding
   // data point in multiple regions
+  /** @type {{timestamp: Date, value: number}[]} */
   const dataPointsAllRegions = [];
 
   // Fetch usage in all regions; some stations end up making connections to

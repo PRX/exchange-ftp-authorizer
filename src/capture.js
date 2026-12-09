@@ -70,6 +70,7 @@ export const handler = async () => {
   const secret = paramValue(params, ENV.ENCRYPTION_SECRET_PARAMETER_ARN);
 
   if (Array.isArray(rows) && rows.length) {
+    /** @type {Object<string, string>} */
     const map = {};
 
     for (const row of rows) {

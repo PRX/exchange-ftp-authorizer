@@ -11,6 +11,7 @@ import { msg, rand, redact } from "./util.js";
 
 // List of stations where Slack messages should not be sampled at 100%.
 // `wxyz: 50` means to sample at (1 / 50) for WXYZ.
+/** @type {Object<string,number>} */
 const SAMPLE_RATES = { kuaf: 50, kuat: 20, redriver: 15 };
 const SILENCED = ["redriver", "will"];
 
